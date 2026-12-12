@@ -1,0 +1,126 @@
+% =====================================================================
+%  MANUSCRIPT TEMPLATE (LaTeX)  -  [JOURNAL NAME]
+%  Compile with pdfLaTeX (Overleaf: choose "pdfLaTeX"). Replace everything in [square brackets].
+%  Email the .tex file (and figures) together with the PDF to the journal submission address.
+% =====================================================================
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}                 % Times-like text and maths
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{caption}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\usepackage{titlesec}
+
+\setstretch{1.15}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries\itshape}{\thesubsection}{0.5em}{}
+\captionsetup{font=small,labelfont=bf}
+
+% ---------------------------------------------------------------------
+%  TITLE BLOCK  (edit the text only)
+% ---------------------------------------------------------------------
+\newcommand{\journalname}{[JOURNAL NAME]}
+\newcommand{\arttitle}{[Title of the Article in Title Case --- maximum 20 words]}
+
+\begin{document}
+
+\begin{center}
+  {\large\bfseries\journalname}\\[2pt]
+  {\small Article type: [Research Article / Review Article / Case Study]}\\[6pt]
+  \rule{\textwidth}{0.6pt}\\[12pt]
+  {\LARGE\bfseries\arttitle\par}
+  \vspace{14pt}
+  {\bfseries [First Author Full Name]$^{1,*}$, [Second Author Full Name]$^{2}$, [Third Author Full Name]$^{1}$}\\[6pt]
+  {\small
+  $^{1}$ [Department, Institution, City, Country]\quad
+  $^{2}$ [Department, Institution, City, Country]\\[2pt]
+  ORCID: [0000-0000-0000-0000]; [0000-0000-0000-0000]\\[2pt]
+  $^{*}$ Corresponding author: [Name], \href{mailto:email@institution.edu}{email@institution.edu}}
+\end{center}
+
+\vspace{6pt}
+
+% ---------------------------------------------------------------------
+%  ABSTRACT AND KEYWORDS
+% ---------------------------------------------------------------------
+\section*{Abstract}
+[Write a single paragraph of 150--250 words stating the background, objective, method, main findings and conclusion. Do not cite references in the abstract.]
+
+\textbf{Keywords:} [keyword 1; keyword 2; keyword 3; keyword 4; keyword 5]
+
+% ---------------------------------------------------------------------
+%  MAIN TEXT
+% ---------------------------------------------------------------------
+\section{Introduction}
+[Introduce the topic, state the research gap, and end with the objectives or research questions of the study. Cite sources as (Author, Year).]
+
+\section{Literature Review}
+[Summarise key previous studies and the theoretical framework.]
+
+\section{Methodology}
+\subsection{Research design}
+[Describe the design, population and sample.]
+
+\subsection{Data collection and analysis}
+[Describe instruments, procedures and statistical or qualitative methods.]
+
+\section{Results}
+[Present the findings. Number tables and figures consecutively. Table captions go above tables; figure captions go below figures.]
+
+\begin{table}[h]
+  \centering
+  \caption{[Caption of the table]}
+  \begin{tabular}{lcc}
+    \toprule
+    Variable & Group A & Group B \\
+    \midrule
+    {[Item 1]} & {[value]} & {[value]} \\
+    {[Item 2]} & {[value]} & {[value]} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% \begin{figure}[h]
+%   \centering
+%   \includegraphics[width=0.7\textwidth]{figure1.png}
+%   \caption{[Caption of the figure]}
+% \end{figure}
+
+\section{Discussion}
+[Interpret the results, compare with earlier research, and state limitations.]
+
+\section{Conclusion}
+[State the main conclusions, implications and suggestions for future research.]
+
+\section*{Acknowledgements}
+[Optional.]
+
+\section*{Funding}
+[State the funding source or write: This research received no external funding.]
+
+\section*{Conflict of Interest}
+[State any conflict of interest or write: The authors declare no conflict of interest.]
+
+\section*{Author Contributions}
+[Optional: e.g. Conceptualisation -- A.B.; Methodology -- C.D.; Writing -- A.B.]
+
+% ---------------------------------------------------------------------
+%  REFERENCES  (APA 7th edition, alphabetical, include the DOI link where available)
+% ---------------------------------------------------------------------
+\section*{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{4pt}
+\raggedright
+\bibitem{ref1} [Author, A. A., \& Author, B. B. (Year). Title of the article. \textit{Journal Name}, \textit{Volume}(Issue), pages. \url{https://doi.org/xxxxx}]
+\bibitem{ref2} [Author, A. A. (Year). \textit{Title of the book} (Edition). Publisher.]
+\end{thebibliography}
+
+\end{document}

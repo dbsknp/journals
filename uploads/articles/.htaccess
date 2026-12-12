@@ -1,0 +1,17 @@
+# PDFs open directly in the browser at /uploads/articles/<name>.pdf
+AddType application/pdf .pdf
+<IfModule mod_headers.c>
+<FilesMatch "\.pdf$">
+Header set Content-Disposition "inline"
+Header set X-Content-Type-Options "nosniff"
+</FilesMatch>
+</IfModule>
+<FilesMatch "(?i)\.(php[0-9]?|phtml|phar|pl|py|cgi|sh)$">
+<IfModule mod_authz_core.c>
+Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+Order allow,deny
+Deny from all
+</IfModule>
+</FilesMatch>

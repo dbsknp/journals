@@ -1,0 +1,7 @@
+# Template downloads: always offer as a download
+AddType application/x-tex .tex
+<IfModule mod_headers.c>
+<FilesMatch "\.(docx|doc|rtf|odt|tex|zip)$">
+Header set Content-Disposition "attachment"
+</FilesMatch>
+</IfModule>
